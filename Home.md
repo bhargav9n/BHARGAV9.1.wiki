@@ -2,4 +2,14 @@
 ## i am bhargav
 ***
  
-![compressed_gm_40_img_849305_151c1370_1697293846363_sc](https://github.com/user-attachments/assets/ba4e429a-1f2c-4943-a57f-9c1ffb0bef7a)
+#include<stdio.h>
+#include<conio.h>
+int n = arr.length;  
+int temp = 0;  
+for(int i=0; i < n; i++){  
+for(int j=1; j < (n-i); j++){  
+if(arr[j-1] > arr[j]){                                 
+    temp = arr[j-1];  
+    arr[j-1] = arr[j];  
+    arr[j] = temp;
+}
