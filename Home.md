@@ -1,4 +1,4 @@
-# Welcome to the BHARGAV9.1 wiki!
+# Welcome to the exam wiki!
 ## i am bhargav
 ***
  
